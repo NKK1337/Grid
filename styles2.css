@@ -1,0 +1,106 @@
+@font-face {
+    font-family: curv;
+    src: url(./fonts/GreatVibes-Regular.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+}
+
+body {
+    background-color: #dbdeff;
+}
+
+.container {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(38, 1.25rem);
+    grid-template-rows: repeat(3, 6.875rem);
+    gap: 0.625rem;
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hed {
+    display: flex;
+    justify-content: center;
+    margin: 2.5rem 0 3.75rem;
+}
+
+.hed h1 {
+    font-family: curv;
+    word-spacing: 0.5rem;
+    font-size: 2.188rem;
+}
+
+.arrow img {
+    width: 2.5rem;
+    height: 22.5rem;
+    margin-right: 1.563rem;
+}
+
+.arrow2 {
+    display: flex;
+    justify-content: center;
+}
+
+.arrow2 img {
+    margin: 1.25rem 0 0 5rem;
+    width: 75rem;
+    height: 2.5rem;
+}
+
+.text {
+    display: flex;
+    justify-content: center;
+    font-size: 1.875rem;
+    font-weight: 545;
+}
+
+.b1 {
+    grid-area: 1/1/2/9;
+    background-color: #d30557;
+}
+
+.b2 {
+    grid-area: 1/9/2/21;
+    background-color: #00aba5;
+}
+
+.b3 {
+    grid-area: 1/21/2/26;
+    background-color: #09957a;
+}
+
+.b4 {
+    grid-area: 1/26/4/31;
+    background-color: #2196d9;
+}
+
+.b5 {
+    grid-area: 1/31/4/38;
+    background-color: #1a6d9f;
+}
+
+.b6 {
+    grid-area: 1/38/4/38;
+    background-color: #5bbffb;
+}
+
+.b7 {
+    grid-area: 2/1/4/9;
+    background-color: #ec6803;
+}
+
+.b8 {
+    grid-area: 2/9/4/26;
+    background-color: #fc865e;
+}
